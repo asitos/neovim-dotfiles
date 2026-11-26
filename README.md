@@ -43,7 +43,7 @@ using with my own [dotfiles](https://github.com/asitos/dotfiles) for the whole s
 
 ## colours used
 
-using matugen for now, falls back to catppuccin theme with slight modifications as default
+using matugen for now using [jalpari.lua](https://github.com/asitos/neovim-dotfiles/blob/main/colors/jalpari.lua), falls back to catppuccin theme with slight modifications as default
 
 ```lua
 local colors = {
