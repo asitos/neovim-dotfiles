@@ -2,6 +2,8 @@
 
 personal neovim configuration files
 
+using with my own [dotfiles](https://github.com/asitos/dotfiles) for the whole system.
+
 ## showcase
 
 <div align="center">
@@ -33,6 +35,7 @@ personal neovim configuration files
 | [nvim-treesitter](https://github.com/nvim-treesitter/nvim-treesitter) | syntax highlighting & parsing |
 | [treesj](https://github.com/Wansmer/treesj) | split/join blocks of code |
 | [twilight](https://github.com/folke/twilight.nvim) | dim inactive lines of code |
+| [whisk](https://github.com/josstei/whisk.nvim) | cursor animations |
 
 </div>
 
@@ -40,7 +43,7 @@ personal neovim configuration files
 
 ## colours used
 
-catppuccin theme with slight modifications
+using matugen for now, falls back to catppuccin theme with slight modifications as default
 
 ```lua
 local colors = {

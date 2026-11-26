@@ -19,6 +19,22 @@ require("lazy").setup({
 	{ import = "plugins.leetcode" },
 	{ import = "plugins.mermaid" },
 	{ import = "plugins.marks" },
+	{ import = "plugins.whisk" },
 
-	{ "catppuccin/nvim", name = "catppuccin", priority = 1000 },
+	{
+		"catppuccin/nvim",
+		name = "catppuccin",
+		priority = 1000,
+		opts = {
+			transparent_background = true,
+		},
+		config = function(_, opts)
+			require("catppuccin").setup(opts)
+			vim.g.transparent_background = true
+			local ok = pcall(vim.cmd.colorscheme, "jalpari")
+			if not ok then
+				vim.cmd.colorscheme("catppuccin")
+			end
+		end,
+	},
 })
